@@ -1,0 +1,17 @@
+{
+  "name": "secure-chat-v0",
+  "version": "0.1.0",
+  "description": "WebSocket relay chat server — unencrypted baseline",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "jest --testPathPattern=tests/ --forceExit"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.16.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
